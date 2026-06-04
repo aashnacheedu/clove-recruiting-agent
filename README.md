@@ -125,59 +125,6 @@ Then run:
 
     streamlit run app.py
 
-## How to push the project to GitHub
-
-Run these commands from the main project folder, not from inside the `.venv` folder.
-
-It is okay if the virtual environment is activated and your terminal shows `(.venv)`, as long as you are still in the main project folder.
-
-Initialize git:
-
-    git init
-
-Add the files:
-
-    git add .
-
-Create the first commit:
-
-    git commit -m "Initial recruiting agent working sample"
-
-Rename the branch to main:
-
-    git branch -M main
-
-Add your GitHub repository as the remote:
-
-    git remote add origin https://github.com/YOUR_USERNAME/clove-recruiting-agent.git
-
-Push the project:
-
-    git push -u origin main
-
-Replace `YOUR_USERNAME` with your GitHub username.
-
-## Optional: How to deploy on Streamlit Community Cloud
-
-1. Push this project to GitHub.
-2. Go to Streamlit Community Cloud.
-3. Sign in with GitHub.
-4. Select New app.
-5. Choose the GitHub repository for this project.
-6. Select the main branch.
-7. Set the main file path to `app.py`.
-8. Click Deploy.
-
-After deployment, Streamlit will provide a public browser link that can be shared with reviewers.
-
-## Notes for deployment
-
-This app is safe to deploy publicly because it uses mock data only.
-
-Do not add real candidate information, Clove Dental data, API keys, passwords, or private credentials to the repository.
-
-If API integrations are added later, credentials should be stored as environment variables or Streamlit secrets, not directly in the code.
-
 ## Future production improvements
 
 A production version could add:
